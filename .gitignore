@@ -1,0 +1,70 @@
+# =========================
+# Java / Spring Boot
+# =========================
+*.class
+*.war
+*.ear
+*.jar
+
+# Logs
+*.log
+logs/
+*.out
+
+# Build output
+target/
+build/
+out/
+bin/
+
+# Dependency caches
+.gradle/
+.mvn/
+!gradle-wrapper.jar
+!mvnw
+!mvnw.cmd
+
+# =========================
+# IDE files
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS/System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Env / Secret
+# =========================
+*.env
+.env.*
+application-*.yml
+application-*.yaml
+application-*.properties
